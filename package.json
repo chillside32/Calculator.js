@@ -16,5 +16,5 @@
   "dependencies": {
     "bootstrap": "^5.3.6",
     "lodash": "^4.17.21"
-  },
+  }
 }
