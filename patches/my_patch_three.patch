@@ -1,0 +1,35 @@
+From f0a7e6cdb5706249768789a6887e201124d7f3e5 Mon Sep 17 00:00:00 2001
+From: Result University <hello@result.school>
+Date: Sun, 11 May 2025 14:59:20 +0500
+Subject: [PATCH] edit bg-color
+
+---
+ src/main.js           | 2 +-
+ src/styles/style.scss | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/src/main.js b/src/main.js
+index 8d4cb28..01fae82 100644
+--- a/src/main.js
++++ b/src/main.js
+@@ -1,5 +1,5 @@
+-import "./styles/style.scss";
+ import "bootstrap/dist/css/bootstrap.min.css";
++import "./styles/style.scss";
+ 
+ import { createCalculator } from "./components/calculator";
+ 
+diff --git a/src/styles/style.scss b/src/styles/style.scss
+index 86b00ba..692c99e 100644
+--- a/src/styles/style.scss
++++ b/src/styles/style.scss
+@@ -1,5 +1,5 @@
+ body {
+-  background-color: rgb(245, 245, 245);
++  background-color: #a7a7a7;
+ }
+ .card {
+   max-width: 400px;
+-- 
+2.41.0.windows.1
+

@@ -1,0 +1,33 @@
+From a13a6cf8adffbfdaf6e02fc9aa02c46595d4429e Mon Sep 17 00:00:00 2001
+From: Result University <hello@result.school>
+Date: Sun, 11 May 2025 13:51:55 +0500
+Subject: [PATCH] add clear button
+
+---
+ src/main.js | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+diff --git a/src/main.js b/src/main.js
+index 4ccc7d4..bfad85d 100644
+--- a/src/main.js
++++ b/src/main.js
+@@ -61,6 +61,16 @@ function renderMathButtons() {
+     btn.onclick = () => handleAction(action);
+     container.appendChild(btn);
+   });
++
++  const clearBtn = document.createElement("button");
++  clearBtn.className = "btn btn-warning w-100 mb-2";
++  clearBtn.textContent = "C";
++  clearBtn.onclick = () => {
++    currentNumber = "";
++    historyList = [];
++    updateDisplay();
++  };
++  container.appendChild(clearBtn);
+ }
+ 
+ function handleAction(action) {
+-- 
+2.41.0.windows.1
+
